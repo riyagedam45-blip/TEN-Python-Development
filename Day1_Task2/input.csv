@@ -1,0 +1,9 @@
+record_id,customer_name,category,amount,status,created_date
+ORD-201,  meera iyer ,electronics,899.95,completed,2026-12-01
+ORD-202,Kabir Mehta,furniture,450.00,in_progress,2026-12-02
+ORD-203,ananya roy,stationery,29.50,COMPLETED,2026-12-03
+ORD-204,Dev Kapoor,books,invalid_price,completed,2026-12-04
+ORD-205,Neha Kulkarni,accessories,120.00,cancelled,2026-12-04
+ORD-206,Arjun Malhotra,software,299.00,completed,2026-13-45
+ORD-207,tanya singh,home office,675.25,completed,2026-12-05
+

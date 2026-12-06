@@ -1,0 +1,68 @@
+[
+  {
+    "record_id": "ORD-101",
+    "customer_name": "Aarav Sharma",
+    "category": "Electronics",
+    "amount": 1250.5,
+    "tax_amount": 225.09,
+    "total_amount": 1475.59,
+    "status": "completed",
+    "created_date": "2026-12-01",
+    "source": "json"
+  },
+  {
+    "record_id": "ORD-103",
+    "customer_name": "Rohan Verma",
+    "category": "Books",
+    "amount": 49.99,
+    "tax_amount": 9.0,
+    "total_amount": 58.99,
+    "status": "completed",
+    "created_date": "2026-12-03",
+    "source": "json"
+  },
+  {
+    "record_id": "ORD-106",
+    "customer_name": "Vikram Joshi",
+    "category": "Software",
+    "amount": 599.0,
+    "tax_amount": 107.82,
+    "total_amount": 706.82,
+    "status": "completed",
+    "created_date": "2026-12-05",
+    "source": "json"
+  },
+  {
+    "record_id": "ORD-201",
+    "customer_name": "Meera Iyer",
+    "category": "Electronics",
+    "amount": 899.95,
+    "tax_amount": 161.99,
+    "total_amount": 1061.94,
+    "status": "completed",
+    "created_date": "2026-12-01",
+    "source": "csv"
+  },
+  {
+    "record_id": "ORD-203",
+    "customer_name": "Ananya Roy",
+    "category": "Stationery",
+    "amount": 29.5,
+    "tax_amount": 5.31,
+    "total_amount": 34.81,
+    "status": "completed",
+    "created_date": "2026-12-03",
+    "source": "csv"
+  },
+  {
+    "record_id": "ORD-207",
+    "customer_name": "Tanya Singh",
+    "category": "Home Office",
+    "amount": 675.25,
+    "tax_amount": 121.55,
+    "total_amount": 796.8,
+    "status": "completed",
+    "created_date": "2026-12-05",
+    "source": "csv"
+  }
+]
