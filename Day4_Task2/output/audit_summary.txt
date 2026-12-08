@@ -1,0 +1,6 @@
+DATA CLEANING AUDIT REPORT
+==========================
+original_records: 13
+cleaned_records: 12
+duplicates_removed: 1
+missing_values_remaining: 0

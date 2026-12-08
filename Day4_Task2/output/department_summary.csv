@@ -1,0 +1,5 @@
+department,employee_count,average_salary,total_salary,average_experience
+Finance,3,53333.333333333336,160000.0,5.0
+HR,3,42333.333333333336,127000.0,2.3333333333333335
+IT,5,57000.0,285000.0,4.4
+Unknown,1,42000.0,42000.0,3.0

@@ -1,0 +1,14 @@
+record_id,employee,department,salary,experience,status
+1,Rahul,IT,45000,2,Active
+2,Priya,HR,38000,3,Active
+3,Amit,IT,55000,5,Active
+4,Neha,Finance,60000,6,Active
+5,Rohan,HR,,2,Inactive
+6,Sneha,IT,70000,,Active
+7,Arjun,Finance,invalid,4,Active
+8,Kavya,,42000,3,Active
+9,Vikas,IT,50000,4,Inactive
+10,Meena,HR,39000,2,Active
+10,Meena,HR,39000,2,Active
+11,Anjali,Finance,,5,Active
+12,Om,IT,65000,7,Active
