@@ -1,0 +1,9 @@
+book_id,title,author,category,available,availability_status
+1,Python Basics,John Smith,Programming,True,Available
+2,Advanced Python,David Miller,Programming,False,Borrowed
+3,Data Science Fundamentals,Sarah Wilson,Data Science,True,Available
+4,Machine Learning,Robert Brown,AI,True,Available
+5,Web Development,John Smith,Programming,False,Borrowed
+6,Database Management,Emma Davis,Database,True,Available
+7,Deep Learning,Michael Lee,AI,True,Available
+8,Cloud Computing,Sophia Taylor,Cloud,False,Borrowed

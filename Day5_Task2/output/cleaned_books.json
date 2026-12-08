@@ -1,0 +1,66 @@
+[
+    {
+        "book_id": "1",
+        "title": "Python Basics",
+        "author": "John Smith",
+        "category": "Programming",
+        "available": true,
+        "availability_status": "Available"
+    },
+    {
+        "book_id": "2",
+        "title": "Advanced Python",
+        "author": "David Miller",
+        "category": "Programming",
+        "available": false,
+        "availability_status": "Borrowed"
+    },
+    {
+        "book_id": "3",
+        "title": "Data Science Fundamentals",
+        "author": "Sarah Wilson",
+        "category": "Data Science",
+        "available": true,
+        "availability_status": "Available"
+    },
+    {
+        "book_id": "4",
+        "title": "Machine Learning",
+        "author": "Robert Brown",
+        "category": "AI",
+        "available": true,
+        "availability_status": "Available"
+    },
+    {
+        "book_id": "5",
+        "title": "Web Development",
+        "author": "John Smith",
+        "category": "Programming",
+        "available": false,
+        "availability_status": "Borrowed"
+    },
+    {
+        "book_id": "6",
+        "title": "Database Management",
+        "author": "Emma Davis",
+        "category": "Database",
+        "available": true,
+        "availability_status": "Available"
+    },
+    {
+        "book_id": "7",
+        "title": "Deep Learning",
+        "author": "Michael Lee",
+        "category": "AI",
+        "available": true,
+        "availability_status": "Available"
+    },
+    {
+        "book_id": "8",
+        "title": "Cloud Computing",
+        "author": "Sophia Taylor",
+        "category": "Cloud",
+        "available": false,
+        "availability_status": "Borrowed"
+    }
+]

@@ -1,0 +1,8 @@
+LIBRARY DATA AUDIT REPORT
+=========================
+json_records: 8
+csv_records: 8
+total_records: 16
+valid_records: 8
+duplicates_removed: 8
+invalid_records: 0
